@@ -178,7 +178,6 @@
     (ok true)
   )
 )
-
 ;; Compliance policy management
 (define-public (create-compliance-policy
   (title (string-ascii 100))
