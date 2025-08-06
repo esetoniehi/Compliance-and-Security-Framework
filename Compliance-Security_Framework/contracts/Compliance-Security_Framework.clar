@@ -295,7 +295,6 @@
     )
   )
 )
-
 ;; Security incident management
 (define-public (report-security-incident
   (title (string-ascii 100))
