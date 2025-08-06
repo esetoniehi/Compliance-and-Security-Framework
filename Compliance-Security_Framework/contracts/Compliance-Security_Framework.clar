@@ -270,7 +270,6 @@
     ERR-NOT-FOUND
   )
 )
-
 ;; Compliance assessment functions
 (define-public (conduct-compliance-assessment
   (policy-id uint)
