@@ -113,7 +113,6 @@
     resolved-at: (optional uint)
   }
 )
-
 ;; Access control functions
 (define-private (is-contract-admin (user principal))
   (is-eq user (var-get contract-admin))
