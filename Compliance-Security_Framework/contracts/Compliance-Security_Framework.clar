@@ -152,7 +152,6 @@
     (ok true)
   )
 )
-
 ;; User role management
 (define-public (assign-user-role 
   (user principal) 
