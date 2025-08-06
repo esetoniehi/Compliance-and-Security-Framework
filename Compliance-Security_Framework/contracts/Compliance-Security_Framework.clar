@@ -134,7 +134,6 @@
     false
   )
 )
-
 ;; Administrative functions
 (define-public (set-compliance-officer (new-officer principal))
   (begin
