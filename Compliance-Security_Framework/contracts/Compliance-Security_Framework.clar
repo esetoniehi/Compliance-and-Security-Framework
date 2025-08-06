@@ -222,7 +222,6 @@
     ERR-NOT-FOUND
   )
 )
-
 ;; Security control management
 (define-public (create-security-control
   (control-id (string-ascii 50))
